@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://cottonil-vaccum.group-alnaddy6.workers.dev/sitemap.xml
